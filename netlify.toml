@@ -4,6 +4,10 @@
 
 [build.environment]
   NODE_VERSION = "22"
+  NPM_FLAGS = "--legacy-peer-deps --no-audit --no-fund"
+  CI = "false"
+  VITE_CONFIG_NATIVE_IGNORE_WARNING = "true"
+  SECRETS_SCAN_OMIT_PATHS = ".env.example"
 
 [[redirects]]
   from = "/*"
