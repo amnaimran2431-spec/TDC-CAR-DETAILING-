@@ -1,0 +1,6 @@
+{
+  "name": "TDC Detailing Studio",
+  "description": "Precision automotive detailing, paint correction, ceramic coating, and paint protection studio at SA Gardens, Kala Shah Kaku, Pakistan.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
